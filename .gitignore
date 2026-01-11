@@ -12,4 +12,7 @@ key.json
 test-key.json
 gcp.json
 
+# Private keys and certificates
+*.pem
+
 node_modules
